@@ -77,7 +77,7 @@ Sulfuras, Hand of Ragnaros, 50, 80
 Sulfuras, Hand of Ragnaros, 1, 80
 Sulfuras, Hand of Ragnaros, -2, 80
 Sulfuras, Hand of Ragnaros, -10, 80
-Conjured Mana Cake, 2, 5
+Conjured Mana Cake, 2, 4
 
 -------- day 2 --------
 name, sellIn, quality
@@ -117,7 +117,7 @@ Sulfuras, Hand of Ragnaros, 50, 80
 Sulfuras, Hand of Ragnaros, 1, 80
 Sulfuras, Hand of Ragnaros, -2, 80
 Sulfuras, Hand of Ragnaros, -10, 80
-Conjured Mana Cake, 1, 4
+Conjured Mana Cake, 1, 2
 
 -------- day 3 --------
 name, sellIn, quality
@@ -157,7 +157,7 @@ Sulfuras, Hand of Ragnaros, 50, 80
 Sulfuras, Hand of Ragnaros, 1, 80
 Sulfuras, Hand of Ragnaros, -2, 80
 Sulfuras, Hand of Ragnaros, -10, 80
-Conjured Mana Cake, 0, 3
+Conjured Mana Cake, 0, 0
 
 -------- day 4 --------
 name, sellIn, quality
@@ -197,7 +197,7 @@ Sulfuras, Hand of Ragnaros, 50, 80
 Sulfuras, Hand of Ragnaros, 1, 80
 Sulfuras, Hand of Ragnaros, -2, 80
 Sulfuras, Hand of Ragnaros, -10, 80
-Conjured Mana Cake, -1, 1
+Conjured Mana Cake, -1, 0
 
 -------- day 5 --------
 name, sellIn, quality
