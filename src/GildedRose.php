@@ -32,7 +32,11 @@ final class GildedRose
                     // Objet légendaire : sellIn et quality ne changent jamais
                     break;
                 default:
-                    $this->updateNormal($item);
+                    if (str_starts_with($item->name, 'Conjured')) {
+                        $this->updateConjured($item);
+                    } else {
+                        $this->updateNormal($item);
+                    }
             }
         }
     }
