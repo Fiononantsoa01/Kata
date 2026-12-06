@@ -32,7 +32,11 @@ export class GildedRose {
 
           break;
         default:
-          this.updateNormal(item);
+          if (item.name.indexOf('Conjured') === 0) {
+            this.updateConjured(item);
+          } else {
+            this.updateNormal(item);
+          }
       }
     }
     return this.items;
@@ -71,6 +75,13 @@ export class GildedRose {
     item.sellIn -= 1;
     if (item.sellIn < 0 && item.quality > 0) {
       item.quality -= 1;
+    }
+  }
+  private updateConjured(item: Item) {
+    item.quality = Math.max(0, item.quality - 2);
+    item.sellIn -= 1;
+    if (item.sellIn < 0) {
+      item.quality = Math.max(0, item.quality - 2);
     }
   }
 }
