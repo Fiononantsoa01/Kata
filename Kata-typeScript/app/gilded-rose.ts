@@ -23,40 +23,16 @@ export class GildedRose {
     for (const item of this.items) {
       switch (item.name) {
         case AGED_BRIE:
-          if (item.quality < 50) {
-            item.quality += 1;
-          }
-          item.sellIn -= 1;
-          if (item.sellIn < 0 && item.quality < 50) {
-            item.quality += 1;
-          }
+          this.updateAgedBrie(item);
           break;
         case BACKSTAGE:
-          if (item.quality < 50) {
-            item.quality += 1;
-            if (item.sellIn < 11 && item.quality < 50) {
-              item.quality += 1;
-            }
-            if (item.sellIn < 6 && item.quality < 50) {
-              item.quality += 1;
-            }
-          }
-          item.sellIn -= 1;
-          if (item.sellIn < 0) {
-            item.quality = 0;
-          }
+          this.updateBackstage(item);
           break;
         case SULFURAS:
+
           break;
         default:
-          if (item.quality > 0) {
-            item.quality -= 1;
-          }
-          item.sellIn -= 1;
-          if (item.sellIn < 0 && item.quality > 0) {
-            item.quality -= 1;
-          }
-
+          this.updateNormal(item);
       }
     }
     return this.items;
